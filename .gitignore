@@ -1,41 +1,55 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
 /node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
-
-# testing
-/coverage
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# env files (can opt-in for committing if needed)
+/.next
+/out
+/private-assets/
 .env*
-
-# vercel
-.vercel
-
-# typescript
+!.env.example
 *.tsbuildinfo
 next-env.d.ts
+
+# ============================================================
+# DEPLOYMENT AND LOCAL CONFIGURATION
+# ============================================================
+
+/.vercel/
+.env*
+!.env.example
+
+# ============================================================
+# PRIVATE DATA AND MIGRATION EXPORTS
+# ============================================================
+
+/private-assets/
+/supabase/migration-output/
+/scripts/certificate_manifest.json
+/portfolio-inline-content.txt
+/PHASE-1.md
+
+# Legacy personal data retained locally.
+# The deployed website retrieves these collections from Supabase.
+
+/src/data/profile.json
+/src/data/certificates.json
+/src/data/playlists.json
+
+# ============================================================
+# LOCAL BACKUPS AND TEMPORARY FILES
+# ============================================================
+
+*.bak
+*.log
+*.tmp
+*.tsbuildinfo
+__pycache__/
+*.pyc
+
+# ============================================================
+# OPERATING SYSTEM FILES
+# ============================================================
+
+.DS_Store
+Thumbs.db
+
+# Unused legacy static project implementation
+/src/components/project-cards.tsx
+/src/data/projects.json
