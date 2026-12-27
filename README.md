@@ -1,19 +1,18 @@
-cat > README.md <<'EOF'
 <div align="center">
 
 # Muhammad Ali Saagar — Personal Portfolio
 
 ### AI/ML Engineer · Aspiring MLOps Engineer · Full-Stack Developer
 
-A modern, full-stack professional portfolio featuring a custom content management system, dynamic project case studies, academic records, professional credentials, and an authenticated administration interface.
+A modern, database-driven professional portfolio showcasing my projects, technical expertise, professional experience, academic journey, certifications, and continuous learning across Computer Science and Artificial Intelligence.
 
-<br />
+<br/>
 
 <a href="https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app">
-  <img src="https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-B7F34A?style=for-the-badge&logo=vercel&logoColor=101C17" alt="Explore Live Portfolio" />
+  <img src="https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-B7F34A?style=for-the-badge&logo=vercel&logoColor=101C17" alt="Explore Live Portfolio"/>
 </a>
 
-<br /><br />
+<br/><br/>
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-101C17?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-1D3328?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -24,56 +23,64 @@ A modern, full-stack professional portfolio featuring a custom content managemen
 ![Motion](https://img.shields.io/badge/Motion-Animations-B7F34A?style=for-the-badge&logoColor=101C17)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-101C17?style=for-the-badge&logo=vercel&logoColor=white)
 
-<br />
+<br/>
 
 <a href="https://github.com/AliMuhammad78">
-  <img src="https://img.shields.io/badge/GitHub-101C17?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-101C17?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/muhammad-ali-saagar-91294a290">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://www.kaggle.com/ali98muhammad45">
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
 </a>
 <a href="https://www.youtube.com/@TechyBits20121">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 
-<br /><br />
+<br/><br/>
 
-**Development:** Completed &nbsp; · &nbsp; **Deployment:** Live &nbsp; · &nbsp; **Content:** Dynamically Managed
+**Development:** Completed &nbsp; · &nbsp; **Deployment:** Live &nbsp; · &nbsp; **Content:** Dynamic
+
+<br/>
+
+<a href="https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app">
+  <img src="./screenshots/01-homepage.png" alt="Muhammad Ali Saagar Professional Portfolio Homepage" width="100%"/>
+</a>
 
 </div>
 
 ---
 
-## Live Website
+## Live Portfolio
 
-<div align="center">
+**Website:** [Explore Muhammad Ali Saagar's Professional Portfolio](https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app)
 
-### [Visit My Professional Portfolio](https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app)
-
-Explore my projects, technical expertise, professional experience, academic journey, certifications, programming collections, and educational resources.
-
-</div>
-
-The portfolio is deployed on Vercel, with Supabase providing its PostgreSQL database, authentication, storage, and dynamic content management infrastructure.
+Explore my applied projects, technical expertise, professional contributions, academic performance, credentials, programming collections, and educational resources.
 
 ---
 
 ## About the Project
 
-This project is a database-driven professional portfolio designed to present my journey from pre-medical education to Computer Science, software engineering, data science, artificial intelligence, and production AI.
+This portfolio represents my journey from pre-medical education to Computer Science, software development, data science, machine learning, deep learning, and intelligent systems.
 
-Rather than building a conventional static portfolio, I developed a full-stack application that separates presentation from content management.
+The objective was not simply to create a personal website, but to build a scalable full-stack application that presents technical work in an organized, interactive, and meaningful way.
 
-The platform allows me to manage portfolio content through a dedicated administration interface without modifying the frontend source code every time I complete a new project, earn a certificate, or update my professional profile.
+The platform combines modern frontend engineering with a database-driven backend, allowing portfolio content to evolve independently of the application source code.
 
-The application combines modern frontend engineering, dynamic server-side rendering, structured content management, authentication, database authorization, and cloud storage.
+Its design emphasizes:
+
+- Professional presentation.
+- Meaningful technical documentation.
+- Responsive and interactive user experiences.
+- Structured and expandable content.
+- Consistent visual identity.
+- Performance and accessibility.
+- Long-term maintainability.
+
+---
 
 ## Portfolio at a Glance
-
-The initial migrated portfolio content includes:
 
 <div align="center">
 
@@ -83,106 +90,174 @@ The initial migrated portfolio content includes:
 
 </div>
 
-These collections can be expanded dynamically through the content management system.
+These figures represent the initial portfolio collection. New projects, certifications, learning resources, and professional contributions will be added as my journey continues.
 
 ---
 
-## Public Portfolio
+## Website Preview
+
+### Projects & Engineering
+
+| Projects Overview | Featured Projects |
+| :---: | :---: |
+| ![Projects Overview](./screenshots/03-projects-overview.png) | ![Featured Projects](./screenshots/04-featured-projects.png) |
+
+Discover applied projects across artificial intelligence, computer vision, machine learning, full-stack development, mobile applications, and parallel computing.
+
+### Technical Case Studies
+
+| Project Case Study | Architecture & Workflow |
+| :---: | :---: |
+| ![Project Case Study](./screenshots/05-project-case-study.png) | ![Project Workflow](./screenshots/06-project-workflow.png) |
+
+Individual project pages provide structured technical explanations, implementation details, methodologies, and source code references.
+
+### Professional Experience
+
+| Experience & Contributions | Client Application |
+| :---: | :---: |
+| ![Professional Experience](./screenshots/07-experience.png) | ![Client Application](./screenshots/08-client-application.png) |
+
+A dedicated section presenting professional contributions, delivered client applications, and ongoing learning experiences.
+
+### Skills & Programming
+
+| Skills & Technologies | Code Gallery |
+| :---: | :---: |
+| ![Skills and Technologies](./screenshots/09-skills.png) | ![Code Gallery](./screenshots/13-code-gallery.png) |
+
+An organized representation of technical disciplines, applied technologies, programming implementations, and computing foundations.
+
+### Academic Journey
+
+| From Medical Sciences to Computing | Education |
+| :---: | :---: |
+| ![Academic Journey](./screenshots/02-academic-journey.png) | ![Education](./screenshots/12-education.png) |
+
+My transition from pre-medical studies to Computer Science, including academic achievements, coursework, and semester-wise performance.
+
+### Certifications & Specializations
+
+| Professional Credentials | Specialization Details |
+| :---: | :---: |
+| ![Certifications](./screenshots/10-certifications.png) | ![Specialization](./screenshots/11-specialization.png) |
+
+Professional certificates, structured specialization programs, individual course records, certificate previews, and available verification links.
+
+### Learning & Teaching
+
+| Learning Overview | Educational Playlists |
+| :---: | :---: |
+| ![Learning Overview](./screenshots/14-learning.png) | ![Learning Playlists](./screenshots/15-learning-playlists.png) |
+
+Educational resources covering computing, mathematics, programming, artificial intelligence, and data visualization.
+
+### Professional Connections
+
+| Contact Page | Inquiry Interface |
+| :---: | :---: |
+| ![Contact Page](./screenshots/16-contact.png) | ![Contact Form](./screenshots/17-contact-form.png) |
+
+Professional connections, collaboration opportunities, technical discussions, and a structured inquiry interface.
+
+---
+
+## Portfolio Pages
 
 | Page | Description |
 | --- | --- |
-| **Home** | Professional introduction, featured projects, technical expertise, achievements, statistics, and personal journey. |
-| **Projects** | Filterable project collection with featured and additional projects. |
+| **Home** | Professional introduction, selected projects, achievements, technical expertise, and personal journey. |
+| **Projects** | Searchable and filterable collection of featured and additional projects. |
 | **Project Details** | Structured technical case studies and individual project documentation. |
-| **Experience** | Client applications, professional contributions, ongoing experience, and practical development. |
-| **Skills** | Technical disciplines, technologies, applied skills, academic foundations, and current learning. |
-| **Education** | Academic journey, semester-wise performance, coursework, and computing foundations. |
-| **Certifications** | Professional specializations, individual course certificates, previews, and verification links. |
-| **Code Gallery** | Programming exercises, algorithms, implementations, and technical collections. |
+| **Experience** | Delivered client applications, professional contributions, and ongoing experience. |
+| **Skills** | Technical disciplines, programming languages, tools, frameworks, and academic foundations. |
+| **Education** | Academic achievements, semester-wise performance, coursework, and educational background. |
+| **Certifications** | Professional specializations, course certificates, previews, and verification links. |
+| **Code Gallery** | Algorithms, programming exercises, technical experiments, and implementation collections. |
 | **Learning** | Educational video playlists and selected learning resources. |
-| **Contact** | Professional connections, social platforms, and inquiry interface. |
-
-## Technical Project Case Studies
-
-Project detail pages are designed to support more than a basic title and description.
-
-Depending on the available project documentation, a case study can include:
-
-- Project overview
-- Problem statement
-- Proposed solution
-- System architecture
-- Implementation workflow
-- Technologies used
-- Dataset and preprocessing
-- Model architecture and training approach
-- Evaluation metrics
-- Screenshots and demonstration videos
-- GitHub repository links
-- Challenges and lessons learned
-- Contributions
-- Limitations and future improvements
-
-Sections are displayed according to the available project data.
+| **Contact** | Professional connections, social platforms, and collaboration inquiries. |
 
 ---
 
-## Custom Content Management System
+## Key Features
 
-The portfolio includes a dedicated authenticated administration interface for managing its content.
+### Frontend Engineering
 
-### Content Management Features
+- Responsive layouts for desktop, tablet, and mobile.
+- Interactive and animated navigation.
+- Forest-green and ivory section contrast.
+- Animated project and skill cards.
+- Search and category-based filtering.
+- Grid and list presentation modes.
+- Responsive image presentation.
+- Interactive certificate previews.
+- Academic performance visualization.
+- Educational playlist integration.
+- Loading states for dynamic content.
+- Reduced-motion support.
+- Reusable React components.
+- Consistent visual design across pages.
 
-- Create new content records.
-- Edit existing content.
-- Save unpublished drafts.
-- Publish and unpublish records.
-- Restore editable drafts from published content.
-- Manage content ordering.
-- Permanently delete individual or selected records.
-- Upload and preview media.
-- Manage project screenshots and demonstration media.
-- Add professional credentials and verification links.
-- Update professional branding and contact information.
-- Configure public visibility settings.
+### Full-Stack Development
 
-### Supported Collections
+- Dynamic, database-driven portfolio content.
+- Reusable and modular application architecture.
+- Structured TypeScript data models.
+- Server-side data retrieval.
+- Database-backed content collections.
+- Cloud-based media storage.
+- Dynamic project detail pages.
+- Content validation.
+- Published content visibility controls.
+- Separation of application code and portfolio content.
+- Extensible architecture for future additions.
 
-```text
-Profile
-Projects
-Certifications
-Skills
-Education
-Experience
-Playlists
-Documents
-Settings
-```
+---
 
-Content updates are separated from source code updates, allowing published portfolio information to change without requiring a new application deployment.
+## Technical Project Case Studies
 
-## Draft and Publication Workflow
+Projects are presented as structured engineering case studies rather than simple project descriptions.
 
-```mermaid
-flowchart LR
-    A[Create or edit content] --> B[Private draft]
-    B --> C[Validate content]
-    C --> D[Publish]
-    D --> E[Published record]
-    E --> F[Filtered public view]
-    F --> G[Public portfolio]
-    E --> H[Unpublish]
-    H --> I[Remove public version]
+Depending on the available documentation, an individual project can include:
 
-    classDef forest fill:#1D3328,stroke:#B7F34A,color:#F4F5EF;
-    classDef lime fill:#B7F34A,stroke:#101C17,color:#101C17;
+| Section | Purpose |
+| --- | --- |
+| Project Overview | Introduces the project and its objectives. |
+| Problem Statement | Explains the problem being addressed. |
+| Proposed Solution | Describes the selected approach. |
+| Architecture | Presents the system design and major components. |
+| Implementation Workflow | Explains the operational pipeline. |
+| Technologies | Lists relevant tools, frameworks, and languages. |
+| Dataset & Preprocessing | Documents data sources and preparation. |
+| Model & Training | Explains machine learning or deep learning approaches. |
+| Evaluation Metrics | Presents available experimental results and performance measurements. |
+| Visual Demonstrations | Displays available screenshots and demonstration videos. |
+| Source Code | Connects visitors to project repositories. |
+| Limitations | Documents challenges and constraints. |
+| Future Improvements | Identifies opportunities for further development. |
 
-    class A,B,C,E,F,H,I forest;
-    class D,G lime;
-```
+Sections are presented according to the information available for each project.
 
-The private draft remains editable independently of the published website content.
+---
+
+## Technical Domains
+
+The portfolio brings together my work and learning across several computing disciplines.
+
+| Domain | Areas |
+| --- | --- |
+| **Artificial Intelligence** | Classical AI, intelligent systems, machine learning, model evaluation |
+| **Deep Learning** | Neural networks, CNNs, sequence models, model training |
+| **Computer Vision** | Object detection, tracking, image processing, YOLO, OpenCV |
+| **Natural Language Processing** | Tokenization, embeddings, attention, generative AI foundations |
+| **Data Science** | Data analysis, visualization, statistical methods, machine learning pipelines |
+| **Full-Stack Development** | React, Next.js, MERN stack, REST APIs |
+| **Mobile Development** | Flutter, Dart, client application development |
+| **Computer Science** | C++, data structures, algorithms, operating systems, databases |
+| **Mathematics** | Linear algebra, probability, statistics, calculus, discrete structures |
+| **Development Operations** | Docker, Linux, Git, WSL, deployment foundations |
+
+My ongoing learning focuses on advanced computer vision, agentic AI, DevOps, MLOps, LLMOps, and the intersection of computing and biological sciences.
 
 ---
 
@@ -190,271 +265,243 @@ The private draft remains editable independently of the published website conten
 
 | Layer | Technologies |
 | --- | --- |
-| Frontend | Next.js, React |
+| Frontend Framework | Next.js 16 |
+| UI Library | React 19 |
 | Programming | TypeScript, JavaScript |
-| Styling | Tailwind CSS, custom CSS |
+| Styling | Tailwind CSS, Custom CSS |
 | Animation | Motion |
 | Icons | Lucide |
 | Backend | Next.js Server Components, Server Actions |
-| Authentication | Supabase Auth |
-| Database | PostgreSQL, Supabase |
-| Authorization | Server-side administrator checks, Row Level Security |
-| Storage | Supabase Storage |
-| Development | Git, GitHub, VS Code, WSL |
+| Database | PostgreSQL |
+| Backend Infrastructure | Supabase |
+| Media Storage | Supabase Storage |
+| Version Control | Git, GitHub |
+| Development Environment | VS Code, WSL, Linux |
 | Deployment | Vercel |
 
+---
+
 ## System Architecture
+
+The application follows a layered full-stack architecture, separating presentation, application logic, data retrieval, and cloud infrastructure.
 
 ```mermaid
 flowchart TD
 
-    V[Public Visitor]
-    A[Authorized Administrator]
+    U[Website Visitor]
+    UI[Responsive User Interface]
+    N[Next.js Application]
+    D[Data Access Layer]
+    P[Published Portfolio Content]
+    DB[(PostgreSQL Database)]
+    S[Cloud Media Storage]
 
-    V --> P[Public Portfolio]
-    A --> AUTH[Authentication and Authorization]
-
-    P --> R[Server Components]
-    AUTH --> CMS[Content Management System]
-
-    CMS --> SA[Server Actions]
-    SA --> DB[(PostgreSQL Database)]
-
-    DB --> VIEW[Privacy-filtered Public View]
-    VIEW --> R
-
-    CMS --> STORAGE[Supabase Storage]
-    STORAGE --> P
+    U --> UI
+    UI --> N
+    N --> D
+    D --> P
+    P --> DB
+    D --> S
+    S --> UI
 
     classDef forest fill:#1D3328,stroke:#B7F34A,color:#F4F5EF;
     classDef lime fill:#B7F34A,stroke:#101C17,color:#101C17;
 
-    class P,R,CMS,SA,AUTH,DB,VIEW,STORAGE forest;
-    class V,A lime;
+    class UI,N,D,P,DB,S forest;
+    class U lime;
 ```
 
-The application uses separate public and administrative data access paths.
+### Architecture Principles
 
-Public pages retrieve published content through a filtered, read-only database view, while authorized administrative operations use the original content table.
-
-## Security and Privacy Design
-
-The application incorporates multiple authorization and privacy mechanisms:
-
-- Verified authentication sessions.
-- Administrator membership checks.
-- Independent server-side authorization.
-- Supabase Row Level Security policies.
-- Private draft and published content separation.
-- Restricted public database access.
-- Privacy-filtered public records.
-- Administrator-controlled storage operations.
-- Private and public media separation.
-- Publication validation for recognized restricted storage references.
-- Environment-based configuration.
-- Explicit confirmation for permanent deletion.
-- Generic not-found responses for unauthorized dashboard requests.
-
-These mechanisms provide layered access controls. Publicly published information and public storage assets must still be reviewed before publication.
+- Separation of concerns.
+- Reusable presentation components.
+- Structured application data.
+- Database-driven rendering.
+- Independent content evolution.
+- Consistent data validation.
+- Expandable technical documentation.
+- Maintainable application organization.
 
 ---
 
-## Visual Design
+## Dynamic Content Architecture
 
-The portfolio follows a forest-inspired visual identity, combining deep green backgrounds, acid-lime accents, ivory sections, and restrained motion.
+Portfolio information is structured into independent content collections.
+
+```mermaid
+flowchart LR
+
+    DB[(Portfolio Database)]
+
+    DB --> P[Projects]
+    DB --> C[Certifications]
+    DB --> S[Skills]
+    DB --> E[Education]
+    DB --> X[Experience]
+    DB --> L[Learning Resources]
+
+    P --> W[Public Portfolio]
+    C --> W
+    S --> W
+    E --> W
+    X --> W
+    L --> W
+
+    classDef forest fill:#1D3328,stroke:#B7F34A,color:#F4F5EF;
+    classDef lime fill:#B7F34A,stroke:#101C17,color:#101C17;
+
+    class DB,P,C,S,E,X,L forest;
+    class W lime;
+```
+
+This approach allows the portfolio to grow alongside my professional development without requiring a redesign whenever new content becomes available.
+
+---
+
+## Visual Identity
+
+The website uses a forest-inspired design system that combines deep green backgrounds, acid-lime highlights, ivory sections, and restrained animations.
 
 <div align="center">
 
-| Color | Hex | Purpose |
-| --- | --- | --- |
-| Deep Forest | `#101C17` | Primary background |
-| Forest Green | `#1D3328` | Cards and navigation |
-| Acid Lime | `#B7F34A` | Interactive elements and highlights |
-| Ivory | `#F4F5EF` | Light sections and contrast |
-| Soft Grey | `#A6ADA7` | Secondary text |
-| Forest Border | `#304238` | Borders and dividers |
+| Color | Preview | Hex | Usage |
+| --- | :---: | --- | --- |
+| Deep Forest | ![Deep Forest](https://img.shields.io/badge/____-101C17?style=flat-square) | `#101C17` | Main background |
+| Forest Green | ![Forest Green](https://img.shields.io/badge/____-1D3328?style=flat-square) | `#1D3328` | Cards and navigation |
+| Acid Lime | ![Acid Lime](https://img.shields.io/badge/____-B7F34A?style=flat-square) | `#B7F34A` | Buttons and highlights |
+| Ivory | ![Ivory](https://img.shields.io/badge/____-F4F5EF?style=flat-square) | `#F4F5EF` | Light sections |
+| Soft Grey | ![Soft Grey](https://img.shields.io/badge/____-A6ADA7?style=flat-square) | `#A6ADA7` | Secondary text |
+| Forest Border | ![Forest Border](https://img.shields.io/badge/____-304238?style=flat-square) | `#304238` | Borders and dividers |
 
 </div>
 
-### Frontend Features
+### Design Philosophy
 
-- Responsive layouts for desktop, tablet, and mobile.
-- Animated and accessible navigation.
-- Dark and ivory section contrast.
-- Interactive project cards.
-- Project search and filtering.
-- Grid and list views.
-- Progressive image presentation.
-- Certificate previews.
-- Academic performance visualization.
-- Technical skill categorization.
-- Integrated educational playlists.
-- Reduced-motion support.
-- Loading states and dynamic content rendering.
-
----
-
-## Project Structure
-
-```text
-personal-portfolio/
-│
-├── public/
-│   ├── images/
-│   └── documents/
-│
-├── src/
-│   ├── app/
-│   │   ├── projects/
-│   │   ├── experience/
-│   │   ├── skills/
-│   │   ├── education/
-│   │   ├── certifications/
-│   │   ├── code/
-│   │   ├── learning/
-│   │   ├── contact/
-│   │   ├── admin/
-│   │   ├── globals.css
-│   │   ├── layout.tsx
-│   │   └── page.tsx
-│   │
-│   ├── components/
-│   │   ├── layout/
-│   │   ├── projects/
-│   │   └── admin/
-│   │
-│   ├── lib/
-│   │   ├── portfolio/
-│   │   ├── supabase/
-│   │   └── auth.ts
-│   │
-│   └── proxy.ts
-│
-├── scripts/
-├── supabase/
-├── .env.example
-├── .gitignore
-├── next.config.ts
-├── package.json
-├── tsconfig.json
-└── README.md
-```
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- A compatible Node.js installation
-- npm
-- Git
-- A configured Supabase project
-
-### 1. Clone the repository
-
-For users with repository access:
-
-```bash
-git clone https://github.com/AliMuhammad78/personal-portfolio.git
-cd personal-portfolio
-```
-
-### 2. Install dependencies
-
-```bash
-npm ci
-```
-
-### 3. Configure environment variables
-
-```bash
-cp .env.example .env.local
-```
-
-Configure the following variables using your own Supabase project:
-
-```env
-NEXT_PUBLIC_SUPABASE_URL=
-NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
-```
-
-The repository does not include actual credentials, private migration exports, or personal data backups.
-
-A fresh Supabase project also requires the database schema, publication functions, public privacy view, administrator allowlist, and storage policies. Environment variables alone do not initialize those resources.
-
-### 4. Start the development server
-
-```bash
-npm run dev
-```
-
-Open `http://localhost:3000`.
-
-### 5. Validate TypeScript
-
-```bash
-npx tsc --noEmit
-```
-
-### 6. Create a production build
-
-```bash
-npm run build
-```
-
-### 7. Start the production server
-
-```bash
-npm run start
-```
+- Elegant rather than visually overloaded.
+- Strong contrast and clear visual hierarchy.
+- Intentional use of accent colors.
+- Consistent spacing and typography.
+- Meaningful micro-interactions.
+- Balanced presentation of technical information.
 
 ---
 
 ## Deployment Architecture
 
-The application is deployed on Vercel through its GitHub integration, while Supabase provides the PostgreSQL database, authentication, and storage backend.
+The application is deployed on Vercel, with Supabase providing its cloud database and media infrastructure.
 
 ```mermaid
 flowchart LR
-    LOCAL[Local Development] --> GIT[GitHub]
-    GIT --> VERCEL[Vercel Deployment]
-    VERCEL <--> SUPABASE[Supabase Cloud]
+
+    A[Local Development]
+    B[GitHub Repository]
+    C[Vercel Deployment]
+    D[Supabase Cloud]
+    E[Live Portfolio]
+
+    A --> B
+    B --> C
+    C <--> D
+    C --> E
 
     classDef forest fill:#1D3328,stroke:#B7F34A,color:#F4F5EF;
     classDef lime fill:#B7F34A,stroke:#101C17,color:#101C17;
 
-    class LOCAL,GIT,SUPABASE forest;
-    class VERCEL lime;
+    class A,B,D forest;
+    class C,E lime;
 ```
 
-Source code changes can trigger new deployments, while published content changes are managed independently through the administration interface.
-
-### Production Environment
-
-| Service | Role |
+| Service | Responsibility |
 | --- | --- |
-| GitHub | Version control and source code management |
-| Vercel | Full-stack Next.js hosting and deployment |
-| Supabase Auth | Administrator authentication |
-| PostgreSQL | Portfolio content and publication states |
-| Supabase Storage | Public media and private asset management |
+| GitHub | Source code version control |
+| Vercel | Application hosting and deployment |
+| Supabase | Cloud backend infrastructure |
+| PostgreSQL | Structured portfolio data |
+| Supabase Storage | Portfolio media and assets |
 
-**Live Website:** [personal-portfolio-eight-delta-i1boka6x0z.vercel.app](https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app)
+Source code changes can trigger new deployments through GitHub integration, while portfolio content follows its independent data lifecycle.
 
 ---
 
-## Future Improvements
+## Development & Quality Assurance
 
-- Enhanced content analytics.
-- Additional project case studies and demonstrations.
-- Expanded educational content.
-- Further accessibility and performance improvements.
-- Extended media management.
-- Improved content revision and backup workflows.
-- Continued development in MLOps, agentic AI, and bioinformatics-related projects.
+The application was developed using an incremental, component-oriented workflow.
 
-## Developer
+Development and validation included:
+
+- TypeScript type checking.
+- Production build testing.
+- Responsive layout testing.
+- Navigation and routing verification.
+- Project filtering verification.
+- Image and certificate rendering checks.
+- Dynamic content testing.
+- Public visibility verification.
+- Production deployment testing.
+- Cross-browser testing.
+
+### Development Commands
+
+Install project dependencies:
+
+```bash
+npm ci
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Validate TypeScript:
+
+```bash
+npx tsc --noEmit
+```
+
+Create an optimized production build:
+
+```bash
+npm run build
+```
+
+Start the production server:
+
+```bash
+npm run start
+```
+
+A compatible Node.js environment and configured backend infrastructure are required for local execution.
+
+---
+
+## Future Roadmap
+
+The portfolio is designed as a continuously evolving platform.
+
+- [x] Professional homepage and visual identity
+- [x] Dynamic project collection
+- [x] Structured technical case studies
+- [x] Professional experience section
+- [x] Skills and technologies section
+- [x] Academic performance visualization
+- [x] Professional certificate organization
+- [x] Programming and code gallery
+- [x] Educational playlist integration
+- [x] Responsive design
+- [x] Cloud database integration
+- [x] Production deployment
+- [ ] Expand project documentation and demonstrations
+- [ ] Introduce additional AI engineering projects
+- [ ] Add advanced MLOps and LLMOps projects
+- [ ] Expand educational resources
+- [ ] Explore bioinformatics-related projects
+- [ ] Continue improving accessibility and performance
+
+---
+
+## About the Developer
 
 <div align="center">
 
@@ -462,19 +509,49 @@ Source code changes can trigger new deployments, while published content changes
 
 **AI/ML Engineer | Aspiring MLOps Engineer | Full-Stack Developer**
 
-Final-year Computer Science student at the University of Gujrat, exploring intelligent systems, deep learning, computer vision, software engineering, and production AI.
+Final-year BS Computer Science student at the University of Gujrat.
 
-[Live Portfolio](https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app) ·
-[GitHub](https://github.com/AliMuhammad78) ·
-[LinkedIn](https://www.linkedin.com/in/muhammad-ali-saagar-91294a290) ·
-[Kaggle](https://www.kaggle.com/ali98muhammad45) ·
-[YouTube](https://www.youtube.com/@TechyBits20121)
+Coming from a pre-medical background, I developed a strong interest in mathematics, data, logical problem-solving, and intelligent systems.
+
+My journey has gradually progressed from programming fundamentals and software development to data science, machine learning, deep learning, computer vision, and production AI.
+
+I am particularly interested in developing practical intelligent systems and understanding how machine learning solutions can be deployed and maintained in real-world environments.
+
+</div>
 
 ---
 
-*From mathematical foundations to intelligent systems.*
+## Connect With Me
+
+<div align="center">
+
+<a href="https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-B7F34A?style=for-the-badge&logo=vercel&logoColor=101C17" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/muhammad-ali-saagar-91294a290">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/AliMuhammad78">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.kaggle.com/ali98muhammad45">
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+</a>
+<a href="https://www.youtube.com/@TechyBits20121">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
+<a href="mailto:alisaagar86@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+Open to professional opportunities, technical discussions, collaborative learning, and meaningful engineering projects.
+
+---
+
+### From mathematical foundations to intelligent systems.
+
+**Designed and developed by Muhammad Ali Saagar.**
 
 </div>
-EOF
-
-echo "SUCCESS: Live portfolio README updated."
