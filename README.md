@@ -1,12 +1,19 @@
+cat > README.md <<'EOF'
 <div align="center">
 
 # Muhammad Ali Saagar — Personal Portfolio
 
 ### AI/ML Engineer · Aspiring MLOps Engineer · Full-Stack Developer
 
-A modern, full-stack professional portfolio with a custom content management system, dynamic project case studies, academic records, professional credentials, and an authenticated administration interface.
+A modern, full-stack professional portfolio featuring a custom content management system, dynamic project case studies, academic records, professional credentials, and an authenticated administration interface.
 
 <br />
+
+<a href="https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app">
+  <img src="https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-B7F34A?style=for-the-badge&logo=vercel&logoColor=101C17" alt="Explore Live Portfolio" />
+</a>
+
+<br /><br />
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-101C17?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-1D3328?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -15,6 +22,7 @@ A modern, full-stack professional portfolio with a custom content management sys
 ![Supabase](https://img.shields.io/badge/Supabase-1D3328?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101C17?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Motion](https://img.shields.io/badge/Motion-Animations-B7F34A?style=for-the-badge&logoColor=101C17)
+![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-101C17?style=for-the-badge&logo=vercel&logoColor=white)
 
 <br />
 
@@ -31,11 +39,25 @@ A modern, full-stack professional portfolio with a custom content management sys
   <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
 </a>
 
-<br />
+<br /><br />
 
-**Development:** Completed locally · **Deployment:** In progress
+**Development:** Completed &nbsp; · &nbsp; **Deployment:** Live &nbsp; · &nbsp; **Content:** Dynamically Managed
 
 </div>
+
+---
+
+## Live Website
+
+<div align="center">
+
+### [Visit My Professional Portfolio](https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app)
+
+Explore my projects, technical expertise, professional experience, academic journey, certifications, programming collections, and educational resources.
+
+</div>
+
+The portfolio is deployed on Vercel, with Supabase providing its PostgreSQL database, authentication, storage, and dynamic content management infrastructure.
 
 ---
 
@@ -151,16 +173,16 @@ flowchart LR
     E --> F[Filtered public view]
     F --> G[Public portfolio]
     E --> H[Unpublish]
-    H --> B
+    H --> I[Remove public version]
 
     classDef forest fill:#1D3328,stroke:#B7F34A,color:#F4F5EF;
     classDef lime fill:#B7F34A,stroke:#101C17,color:#101C17;
 
-    class A,B,C,E,F,H forest;
+    class A,B,C,E,F,H,I forest;
     class D,G lime;
 ```
 
-The draft remains editable independently of the published website content.
+The private draft remains editable independently of the published website content.
 
 ---
 
@@ -179,7 +201,7 @@ The draft remains editable independently of the published website content.
 | Authorization | Server-side administrator checks, Row Level Security |
 | Storage | Supabase Storage |
 | Development | Git, GitHub, VS Code, WSL |
-| Deployment | Vercel — planned hosting platform |
+| Deployment | Vercel |
 
 ## System Architecture
 
@@ -331,8 +353,10 @@ personal-portfolio/
 
 ### 1. Clone the repository
 
+For users with repository access:
+
 ```bash
-git clone <repository-url>
+git clone https://github.com/AliMuhammad78/personal-portfolio.git
 cd personal-portfolio
 ```
 
@@ -385,9 +409,11 @@ npm run build
 npm run start
 ```
 
+---
+
 ## Deployment Architecture
 
-The planned deployment workflow connects GitHub and Vercel, while Supabase provides the existing PostgreSQL database, authentication, and storage backend.
+The application is deployed on Vercel through its GitHub integration, while Supabase provides the PostgreSQL database, authentication, and storage backend.
 
 ```mermaid
 flowchart LR
@@ -403,6 +429,18 @@ flowchart LR
 ```
 
 Source code changes can trigger new deployments, while published content changes are managed independently through the administration interface.
+
+### Production Environment
+
+| Service | Role |
+| --- | --- |
+| GitHub | Version control and source code management |
+| Vercel | Full-stack Next.js hosting and deployment |
+| Supabase Auth | Administrator authentication |
+| PostgreSQL | Portfolio content and publication states |
+| Supabase Storage | Public media and private asset management |
+
+**Live Website:** [personal-portfolio-eight-delta-i1boka6x0z.vercel.app](https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app)
 
 ---
 
@@ -426,6 +464,7 @@ Source code changes can trigger new deployments, while published content changes
 
 Final-year Computer Science student at the University of Gujrat, exploring intelligent systems, deep learning, computer vision, software engineering, and production AI.
 
+[Live Portfolio](https://personal-portfolio-eight-delta-i1boka6x0z.vercel.app) ·
 [GitHub](https://github.com/AliMuhammad78) ·
 [LinkedIn](https://www.linkedin.com/in/muhammad-ali-saagar-91294a290) ·
 [Kaggle](https://www.kaggle.com/ali98muhammad45) ·
@@ -436,3 +475,6 @@ Final-year Computer Science student at the University of Gujrat, exploring intel
 *From mathematical foundations to intelligent systems.*
 
 </div>
+EOF
+
+echo "SUCCESS: Live portfolio README updated."
